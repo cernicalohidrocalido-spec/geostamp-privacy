@@ -1,12 +1,12 @@
-Política de Privacidad de GeoStamp Camera
+Política de Privacidad de Cámara GeoEstampa
 Versión: 2026.05
 Fecha de vigencia: 6 de mayo de 2026
 Desarrollador: Chrysaetos Soluciones Ambientales
 Contacto: flozanor@yahoo.com
 
 1. Introducción
-GeoStamp Camera es una aplicación de captura fotográfica con estampado de datos de geolocalización, diseñada para trabajo de campo profesional. Esta política describe cómo se recopilan, usan y protegen los datos del usuario.
-GeoStamp Camera está diseñada con un principio fundamental: tus datos son tuyos. La aplicación funciona completamente sin conexión a internet (offline-first) y no transmite información personal a servidores externos.
+Cámara GeoEstampa es una aplicación de captura fotográfica con estampado de datos de geolocalización, diseñada para trabajo de campo profesional. Esta política describe cómo se recopilan, usan y protegen los datos del usuario.
+Cámara GeoEstampa está diseñada con un principio fundamental: tus datos son tuyos. La aplicación funciona completamente sin conexión a internet (offline-first) y no transmite información personal a servidores externos.
 
 2. Datos que la aplicación procesa
 2.1 Datos de ubicación GPS
@@ -38,7 +38,7 @@ Ninguna preferencia del usuario se sincroniza con servidores externos.
 
 
 3. Datos que la aplicación NO recopila
-GeoStamp Camera no recopila, almacena ni transmite ninguno de los siguientes datos:
+Cámara GeoEstampa no recopila, almacena ni transmite ninguno de los siguientes datos:
 
 Nombre, correo electrónico ni información de identificación personal.
 Identificadores de dispositivo (IMEI, Android ID, etc.).
@@ -60,7 +60,7 @@ No se usa para enviar datos del usuario a terceros.
 
 5. Compartir y terceros
 5.1 Sin publicidad
-GeoStamp Camera no contiene anuncios de ningún tipo. No está integrado con ninguna red publicitaria.
+Cámara GeoEstampa no contiene anuncios de ningún tipo. No está integrado con ninguna red publicitaria.
 5.2 Sin SDKs de terceros de analítica
 La aplicación no incluye SDKs de Facebook, Google Analytics, Firebase Analytics, Crashlytics ni ningún otro servicio de análisis de comportamiento del usuario.
 5.3 Geocodificación
@@ -71,7 +71,7 @@ La verificación de hora usa servidores NTP públicos del pool pool.ntp.org. Sol
 6. Almacenamiento y seguridad de datos
 
 Todos los datos generados por la aplicación se almacenan localmente en el dispositivo del usuario.
-No existe ningún servidor de GeoStamp Camera que almacene datos de usuarios.
+No existe ningún servidor de Cámara GeoEstampa que almacene datos de usuarios.
 La seguridad de los datos locales depende de la seguridad del propio dispositivo (pantalla de bloqueo, cifrado del dispositivo, etc.).
 Al desinstalar la aplicación, todos los datos de configuración se eliminan automáticamente. Las fotografías guardadas en la galería permanecen hasta que el usuario las elimine manualmente.
 
@@ -85,7 +85,7 @@ Toda la configuración: Desinstalando la aplicación.
 
 
 8. Usuarios menores de edad
-GeoStamp Camera está diseñada para uso profesional y académico por personas adultas. No está dirigida a menores de 13 años. No recopilamos conscientemente datos de menores de edad.
+Cámara GeoEstampa está diseñada para uso profesional y académico por personas adultas. No está dirigida a menores de 13 años. No recopilamos conscientemente datos de menores de edad.
 
 9. Cambios a esta política
 Cualquier actualización a esta política de privacidad se reflejará en la versión publicada dentro de la aplicación y en la tienda de aplicaciones. La fecha de vigencia se actualizará con cada revisión. El uso continuado de la aplicación después de una actualización constituye la aceptación de los cambios.
